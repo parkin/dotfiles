@@ -6,11 +6,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1793207737,
-        "narHash": "sha256-mIBBJIZ4YfuaMOMThmFE1mdiqd6FLZ0XPNNOO0xs4Rc=",
+        "lastModified": 1794253066,
+        "narHash": "sha256-/odQKJTX/pKLtPxJqOFdZKnfA9nP+fitMVXcBvhAt18=",
         "ref": "refs/heads/main",
-        "rev": "1d6e4ec34aa428fbfcfa121adb0d8db35271fcb8",
-        "revCount": 20,
+        "rev": "a7fce7fc589d6269aa82667402c6f6cd7bae12b0",
+        "revCount": 21,
         "type": "git",
         "url": "ssh://git@github.ibm.com/parkin/bobshell-nix"
       },
