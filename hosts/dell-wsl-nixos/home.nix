@@ -28,6 +28,10 @@ in
     email = "parkin@ibm.com";
   };
 
+  # let git (and therefore nix's git+https fetcher) use gh's token for the bobshell flake input
+  programs.git.settings.credential."https://github.ibm.com".helper =
+    "!${pkgs.gh}/bin/gh auth git-credential";
+
   # add extra line to auto-launch ssh-agent and use ssh-add for WSL
   # see https://docs.github.com/en/authentication/connecting-to-github-with-ssh/working-with-ssh-key-passphrases#auto-launching-ssh-agent-on-git-for-windows
   programs.zsh.initContent = ''

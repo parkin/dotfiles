@@ -12,11 +12,11 @@
         "rev": "a7fce7fc589d6269aa82667402c6f6cd7bae12b0",
         "revCount": 21,
         "type": "git",
-        "url": "ssh://git@github.ibm.com/parkin/bobshell-nix"
+        "url": "https://github.ibm.com/parkin/bobshell-nix"
       },
       "original": {
         "type": "git",
-        "url": "ssh://git@github.ibm.com/parkin/bobshell-nix"
+        "url": "https://github.ibm.com/parkin/bobshell-nix"
       }
     },
     "disko": {
